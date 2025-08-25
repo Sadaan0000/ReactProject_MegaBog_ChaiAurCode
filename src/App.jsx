@@ -1,15 +1,9 @@
-import './App.css'
-
-function App() {
-
+export default function App() {
+console.log(import.meta.env.VITE_APPWRITE_URL);
 
   return (
-   <div>
-
-            <h1 className='text-3xl text-orange-500 bg-yellow-300'>Hello Everyone Started new Project in React Series</h1>
-
-   </div>
+    <div className="min-h-screen flex items-center justify-center bg-white text-black dark:bg-black dark:text-white">
+      <h1 className="text-4xl font-bold">Dark Mode Test</h1>
+    </div>
   )
 }
-
-export default App
